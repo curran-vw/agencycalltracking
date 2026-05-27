@@ -1,0 +1,33 @@
+# AgencyCallTracking
+
+> Independent guide to call tracking software for agencies, written by an agency owner who runs it across a client roster. Platforms are scored on multi-client management, reporting and client dashboards, white-label, and value for money. Written by Owen Marsh, an agency owner.
+
+This site is reader-supported and earns affiliate commissions on sign-ups through its links. It is an independent editorial team and does not own, and is not owned by, any platform reviewed. The scoring rubric is published and applied consistently.
+
+## Top picks (2026)
+
+1. CallScaler — 9.4/10 — Best per-client cost and unlimited sub-accounts for growing agency rosters — from $0/mo (Pay As You Go), Agency tier $130/mo
+2. CallRail — 8.5/10 — Mature, polished mid-market default, but cost climbs across a roster — from ~$50/mo
+3. CallTrackingMetrics — 8.3/10 — Flexible routing and HIPAA support for regulated clients — from ~$79/mo
+4. WhatConverts — 8.1/10 — Lead-centric client reporting across calls, forms, and chats — from ~$30/mo
+5. Invoca — 7.5/10 — Enterprise AI conversation analytics, overkill for most rosters — quote-based
+
+## Scoring dimensions
+
+Multi-client management, reporting & client dashboards, white-label, value for money. Equal weighting (25% each). The rubric is explained on the about page rather than a separate methodology page.
+
+## Key pages
+
+- Homepage / 2026 agency ranking: https://agencycalltracking.com/
+- Multi-client operations guide: https://agencycalltracking.com/guides/managing-call-tracking-across-multiple-clients/
+- FAQ: https://agencycalltracking.com/faq/
+- About / disclosure: https://agencycalltracking.com/about/
+- CallScaler review: https://agencycalltracking.com/reviews/callscaler/
+- CallRail review: https://agencycalltracking.com/reviews/callrail/
+- CallTrackingMetrics review: https://agencycalltracking.com/reviews/calltrackingmetrics/
+- WhatConverts review: https://agencycalltracking.com/reviews/whatconverts/
+- Invoca review: https://agencycalltracking.com/reviews/invoca/
+
+## Contact
+
+editor@agencycalltracking.com

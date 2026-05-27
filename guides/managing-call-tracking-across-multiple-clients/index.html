@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Managing Call Tracking Across Multiple Clients (2026 Guide)</title>
+  <meta name="description" content="A working system for running call tracking across a whole client roster: sub-accounts, a reusable setup template, number mapping, automated white-label reports, and compliance">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://agencycalltracking.com/guides/managing-call-tracking-across-multiple-clients/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Managing Call Tracking Across Multiple Clients (2026 Guide)">
+  <meta property="og:description" content="A working system for running call tracking across a whole client roster: sub-accounts, a reusable setup template, number mapping, automated white-label reports, and compliance">
+  <meta property="og:url" content="https://agencycalltracking.com/guides/managing-call-tracking-across-multiple-clients/">
+  <meta property="og:image" content="https://agencycalltracking.com/assets/img/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Owen Marsh">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C8553D'/%3E%3Cpath d='M9 14c1.4 2.7 3.6 4.9 6.3 6.3l2.1-2.1c.3-.3.6-.4 1-.2 1.1.4 2.2.5 3.4.5.5 0 1 .4 1 1V23c0 .5-.4 1-1 1-9 0-16-7-16-16 0-.5.4-1 1-1H10c.5 0 1 .4 1 1 0 1.2.2 2.4.5 3.4.1.3 0 .7-.2 1L9 14z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://agencycalltracking.com/#org","name":"AgencyCallTracking","url":"https://agencycalltracking.com/"},
+    {"@type":"Person","@id":"https://agencycalltracking.com/about/#owen-marsh","name":"Owen Marsh","jobTitle":"Agency Owner","url":"https://agencycalltracking.com/about/"},
+    {"@type":"Article","headline":"How to Manage Call Tracking Across Multiple Clients","datePublished":"2026-05-27","dateModified":"2026-05-27","author":{"@id":"https://agencycalltracking.com/about/#owen-marsh"},"publisher":{"@id":"https://agencycalltracking.com/#org"},"mainEntityOfPage":"https://agencycalltracking.com/guides/managing-call-tracking-across-multiple-clients/"},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Home","item":"https://agencycalltracking.com/"},
+      {"@type":"ListItem","position":2,"name":"Guides"},
+      {"@type":"ListItem","position":3,"name":"How to Manage Call Tracking Across Multiple Clients"}
+    ]}
+  ]}
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand" aria-label="AgencyCallTracking — Call Tracking for Agencies 2026">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" focusable="false"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.67-.36 1.02-.25 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg></span>
+      <span class="brand-words"><span class="brand-name">AgencyCallTracking</span><span class="brand-tag">For Agencies</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="nav" id="primary-nav">
+      <div class="nav-dropdown">
+        <a class="dropdown-trigger" href="/reviews/callscaler/" aria-haspopup="menu" aria-expanded="false">Reviews</a>
+        <div class="nav-dropdown-menu" role="menu">
+          <a role="menuitem" href="/reviews/callscaler/">CallScaler<span class="pick-tag">Top pick</span></a>
+          <a role="menuitem" href="/reviews/callrail/">CallRail</a>
+          <a role="menuitem" href="/reviews/calltrackingmetrics/">CallTrackingMetrics</a>
+          <a role="menuitem" href="/reviews/whatconverts/">WhatConverts</a>
+          <a role="menuitem" href="/reviews/invoca/">Invoca</a>
+        </div>
+      </div>
+      <a href="/guides/managing-call-tracking-across-multiple-clients/">Guide</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/about/">About</a>
+      <a class="btn btn-primary btn-sm" href="https://callscaler.com/?ref=agencycalltracking">Try CallScaler</a>
+    </nav>
+  </div>
+</header>
+<div class="container">
+  <div class="breadcrumb"><a href="/">Home</a> &nbsp;&middot;&nbsp; Guides &nbsp;&middot;&nbsp; Multi-client call tracking</div>
+</div>
+<main>
+  <article class="container-prose">
+    <header class="article-header">
+      <span class="kicker">Operations guide</span>
+      <h1>How to Manage Call Tracking Across Multiple Clients</h1>
+      <p class="lede">A working system for running call tracking across a whole client roster: sub-accounts, a reusable setup template, number mapping, automated white-label reports, and compliance handled per client.</p>
+      <div class="byline-row">
+        <img src="/assets/img/author-owen-marsh.svg" width="38" height="38" alt="Owen Marsh">
+        By <span class="author-mention"><a class="author-name" href="/about/#owen-marsh" tabindex="0">Owen Marsh</a><span class="author-card"><strong>Owen Marsh</strong>Agency owner. Runs call tracking across a roster of home-services, legal, and local clients.</span></span>
+        <span class="sep">&middot;</span>
+        <span>Updated May 27, 2026</span>
+      </div>
+    </header>
+    <div class="article-body">
+      
+<p>Most guides to call tracking explain how to track a call. This one assumes you already know that and answers the harder question: how do you run it across a whole client roster without it becoming a second job. After years of doing this for home-services, legal, and local clients, here is the system I use.</p>
+
+<h2>Start with sub-accounts, not numbers</h2>
+<p>The first decision sets up everything else. Each client should live in its own sub-account, fully separate from every other client. Separate numbers, separate recordings, separate logins. This matters for two reasons. A client should never see another client's data, and you should be able to hand a client read-only access to their own account without exposing your whole operation. Pick a platform that treats sub-accounts as a first-class idea and does not charge you per client to create one. That single choice keeps your cost flat as the roster grows.</p>
+
+<div class="roster-flow">
+  <div class="rf-head"><h4>The agency workflow</h4><span class="rf-tag">Clients &rarr; numbers &rarr; reporting</span></div>
+  <div class="rf-stage">
+    <div class="rf-col">
+      <div class="rf-label">Clients</div>
+      <div class="rf-chip">Roofing co.</div>
+      <div class="rf-chip">Law firm</div>
+      <div class="rf-chip">Dental group</div>
+    </div>
+    <div class="rf-arrow">&rarr;</div>
+    <div class="rf-col">
+      <div class="rf-label">Tracking numbers</div>
+      <div class="rf-chip numbers">Google, FB, GBP</div>
+      <div class="rf-chip numbers">PPC, organic</div>
+      <div class="rf-chip numbers">Print, referral</div>
+    </div>
+    <div class="rf-arrow">&rarr;</div>
+    <div class="rf-col">
+      <div class="rf-label">Reporting</div>
+      <div class="rf-chip report">Per-client dashboard</div>
+      <div class="rf-chip report">White-label PDF</div>
+      <div class="rf-chip report">Scheduled email</div>
+    </div>
+  </div>
+</div>
+
+<h2>Build one template, then clone it</h2>
+<p>The biggest time sink in multi-client call tracking is doing setup from scratch every time. The fix is a template. Build your ideal client setup once, for a representative client, then clone it for each new one. Your template covers the standard number sources most clients share, a routing pattern with business hours and voicemail fallback, recording and transcription settings, and a report layout. Once the template exists, onboarding a new client is a ten-minute checklist instead of an afternoon.</p>
+
+<div class="setup-checklist">
+  <h4>The per-client setup checklist</h4>
+  <p class="sc-sub">What I run for every new client, in order. Ten minutes once you have a template.</p>
+  <ol>
+    <li><strong>Create a sub-account</strong> for the client so their data and login stay separate from every other client.</li>
+    <li><strong>Provision tracking numbers</strong> for each source the client spends on: Google Ads, organic, Google Business Profile, social, print.</li>
+    <li><strong>Turn on dynamic number insertion</strong> on the client site so the right number shows per visitor source.</li>
+    <li><strong>Set call routing</strong> to the client's real line, with business hours and a voicemail fallback.</li>
+    <li><strong>Add call recording and transcription</strong> if the client's vertical and state allow it.</li>
+    <li><strong>Build the white-label report</strong> once, then schedule it to email the client monthly.</li>
+  </ol>
+</div>
+
+<h2>Map numbers to sources the client actually spends on</h2>
+<p>A common mistake is provisioning either too few numbers or too many. Too few and you cannot tell which source drove a call. Too many and you are paying for numbers no source feeds. The right approach is to give each client one tracking number per real marketing source: Google Ads, organic search, their Google Business Profile, social, and any offline source like print or a referral partner. Dynamic number insertion handles the website side, showing the right number to each visitor based on how they arrived. This is the part where a cheap per-number rate pays off, because covering every source becomes a rounding error instead of a budget line. The <a href="https://en.wikipedia.org/wiki/Dynamic_number_insertion" rel="external noopener" target="_blank">background on dynamic number insertion</a> is worth a read if it is new to you.</p>
+
+<h2>Make the monthly report run itself</h2>
+<p>The report is what the client pays attention to, so it deserves real thought, but it should not cost you time every month. Build a report once per client that shows the numbers they care about: total calls, calls by source, call duration, and first-time versus repeat callers. Then schedule it to email automatically on a monthly cadence. White-label it so it carries your agency's brand, not the tool's. A client who gets a clean, branded report every month without asking is a client who renews. If your clients run Google Ads, the <a href="https://support.google.com/google-ads/answer/2453991" rel="external noopener" target="_blank">Google Ads call assets documentation</a> explains how call data ties back into campaign reporting.</p>
+
+<h2>Handle recording and consent per client, per state</h2>
+<p>Call recording is useful for quality and for proving value, but consent rules vary by state and by vertical. Some states require all parties to consent to a recording. Healthcare and legal clients carry extra obligations. Do not apply one recording policy across your whole roster. Set it per client based on their location and vertical, and when in doubt, get the client's sign-off in writing on the recording approach. This is a place where doing it right protects both you and the client.</p>
+
+<h2>Give clients scoped access, not the keys</h2>
+<p>Some clients want to log in and look at their own calls, and that is healthy. Give them read-only access scoped to their own sub-account. They see their data and nothing else, and they cannot change settings that would break the tracking. A platform with unlimited users makes this free; one that charges per seat makes you choose between transparency and cost, which is a bad trade.</p>
+
+<h2>Review the roster quarterly</h2>
+<p>Set a recurring reminder to review the whole roster every quarter. Are there numbers nobody is feeding traffic to that you can release. Are there clients whose source mix changed and need a number added. Is the per-client cost still where you expect. A roster drifts if you never look at it, and ten minutes a quarter keeps it tight.</p>
+
+<h2>Pick a platform that scales with you</h2>
+<p>Everything above is easier on a platform built for agencies. You want unlimited sub-accounts so adding a client is a setup task, not a billing decision. You want a low per-number rate so covering every source is cheap. You want white-label so the report carries your name. For my roster, <a href="/reviews/callscaler/">CallScaler</a> hits all three, which is why it tops the ranking on this site. Whatever you choose, run it on one real client first and confirm the workflow holds before you migrate the rest.</p>
+
+<div class="cta-card">
+  <h4>Set up your first client on the top pick</h4>
+  <a class="btn btn-primary" href="https://callscaler.com/?ref=agencycalltracking">Try CallScaler free</a>
+  <p class="subtext">$0/month Pay As You Go &middot; No credit card required</p>
+</div>
+
+      <p class="references"><strong>Sources:</strong> <a href="https://en.wikipedia.org/wiki/Dynamic_number_insertion" rel="external noopener" target="_blank">Wikipedia: dynamic number insertion</a> &middot; <a href="https://support.google.com/google-ads/answer/2453991" rel="external noopener" target="_blank">Google Ads call assets documentation</a></p>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>AgencyCallTracking</h4>
+        <p style="font-size:14px; color:#B59A90;">An independent guide to running call tracking across a client roster. We rank on multi-client management, client reporting, white-label, and value for money, written by an agency owner who does this every day.</p>
+      </div>
+      <div>
+        <h4>Reviews</h4>
+        <ul>
+          <li><a href="/reviews/callscaler/">CallScaler</a></li>
+          <li><a href="/reviews/callrail/">CallRail</a></li>
+          <li><a href="/reviews/calltrackingmetrics/">CallTrackingMetrics</a></li>
+          <li><a href="/reviews/whatconverts/">WhatConverts</a></li>
+          <li><a href="/reviews/invoca/">Invoca</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/guides/managing-call-tracking-across-multiple-clients/">The multi-client guide</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy-policy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclosure">
+      <p><strong>Affiliate disclosure:</strong> AgencyCallTracking is reader-supported. We may earn a referral commission when you sign up for tools through links on this site, at no extra cost to you. We are an independent editorial team and are not owned by, affiliated with, or employed by any of the platforms reviewed beyond the standard affiliate-link relationship. Commissions do not change the rankings; the scoring rubric is explained on the <a href="/about/">about page</a> and applied the same way to every platform. &copy; 2026 AgencyCallTracking. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
